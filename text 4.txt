@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HomeGlow Cleaning — LA & Orange County</title>
+  <meta name="description" content="HomeGlow Cleaning — warm, reliable residential and commercial cleaning serving Los Angeles & Orange County. Deep cleaning, move-in/out, recurring plans."/>
+  <meta name="theme-color" content="#EDE6DC"/>
+  <!-- Google / Safari tile -->
+  <meta name="msapplication-TileColor" content="#EDE6DC">
+
+  <!-- Simple Open Graph -->
+  <meta property="og:title" content="HomeGlow Cleaning" />
+  <meta property="og:description" content="Warm, reliable cleaning for homes and offices across LA & Orange County." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#fbf9f6;
+      --card:#fff;
+      --accent:#9aae9a;       /* soft sage */
+      --accent-2:#f2caaa;     /* warm beige */
+      --muted:#6b6b6b;
+      --radius:14px;
+      --maxw:1100px;
+      --shadow: 0 8px 24px rgba(36,36,36,0.08);
+      --glass: rgba(255,255,255,0.6);
+      --accent-contrast: #fff;
+      --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--font-sans);
+      background: linear-gradient(180deg,#fbf9f6 0%, #f7f3ef 100%);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:24px;}
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:40;
+      backdrop-filter: blur(6px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.5));
+      border-bottom: 1px solid rgba(0,0,0,0.04);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:12px; padding:14px 24px;
+      max-width:var(--maxw); margin:0 auto;
+    }
+    .brand{display:flex; gap:12px; align-items:center; text-decoration:none; color:inherit}
+    .logo{
+      width:56px;height:56px;border-radius:12px;background:
+      linear-gradient(135deg,var(--accent-2),#fff);
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:var(--shadow);
+      font-weight:700;color:#6b4a2a;
+      font-size:18px;
+    }
+    .brand h1{font-size:18px;margin:0}
+    .brand p{margin:0;font-size:12px;color:var(--muted)}
+
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600;font-size:14px}
+    .cta{display:inline-block;padding:10px 14px;background:var(--accent);color:var(--accent-contrast);border-radius:10px;text-decoration:none;font-weight:700}
+    .hero{
+      padding:40px 24px;
+      display:flex;gap:36px;align-items:center;justify-content:space-between;
+      max-width:var(--maxw); margin:22px auto;
+    }
+    .hero-left{flex:1; min-width:260px}
+    .kicker{display:inline-block;background:linear-gradient(90deg,#fff0,#fff0);padding:6px 10px;border-radius:999px;font-weight:700;color:#7a7a7a;font-size:13px}
+    h2{font-size:34px;margin:12px 0 8px}
+    .lead{color:#444;margin-bottom:18px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn-primary{background:var(--accent);color:var(--accent-contrast);padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700}
+    .btn-ghost{background:transparent;border:2px solid rgba(0,0,0,0.06);padding:10px 16px;border-radius:12px;text-decoration:none;color:var(--muted)}
+
+    .hero-right{
+      width:420px; max-width:44%;
+      background:linear-gradient(180deg, #fff, #fff);
+      border-radius:18px; padding:18px; box-shadow:var(--shadow);
+      display:flex;flex-direction:column;gap:12px;
+    }
+    .feature{
+      display:flex;gap:12px;align-items:flex-start;
+    }
+    .feature .icon{
+      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#fff,#f6f6f6);
+      display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--accent-2);box-shadow:0 6px 18px rgba(0,0,0,0.04);
+    }
+    .feature h4{margin:0 0 6px 0;font-size:15px}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Services */
+    .services{background:transparent;padding:30px 24px;max-width:var(--maxw);margin:8px auto;border-radius:12px}
+    .service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .service-card{background:var(--card);padding:16px;border-radius:12px;box-shadow:var(--shadow);min-height:110px}
+    .service-card h3{margin:0 0 8px}
+
+    /* Testimonials */
+    .testimonials{padding:24px;margin:8px auto;max-width:var(--maxw)}
+    .testimonial{background:linear-gradient(180deg,#fff,#fff);padding:16px;border-radius:12px;box-shadow:var(--shadow);}
+
+    /* Contact */
+    .contact{background:linear-gradient(180deg,#fff,#fcfbf9);padding:28px;border-radius:16px;box-shadow:var(--shadow);max-width:var(--maxw);margin:18px auto}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    label{display:block;font-weight:700;margin-bottom:6px}
+    input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.08);font-size:15px}
+    textarea{min-height:120px;resize:vertical}
+    .contact-info{display:flex;flex-direction:column;gap:10px;justify-content:center}
+    .small{color:var(--muted);font-size:13px}
+
+    footer{padding:18px 24px;margin-top:26px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{flex-direction:column;align-items:stretch}
+      .hero-right{max-width:100%;width:100%}
+      .contact-grid{grid-template-columns:1fr}
+      nav a{display:none}
+    }
+
+    /* subtle utilities */
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,#fff,#fff);font-weight:700}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#top">
+        <div class="logo" aria-hidden="true">HG</div>
+        <div>
+          <h1>HomeGlow Cleaning</h1>
+          <p>Making homes shine with heart</p>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="cta" href="tel:+17143986442">Call: (714) 398-6442</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-left">
+        <span class="kicker">Warm • Trusted • Local</span>
+        <h2 id="hero-heading">Welcome to HomeGlow Cleaning</h2>
+        <p class="lead">Serving Los Angeles & Orange County with care, detail, and a personal touch. From quick refreshes to deep move-out cleanings, we treat every home like family.</p>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contact">Book a Cleaning</a>
+          <a class="btn-ghost" href="#services">View Services</a>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:14px">
+          <strong>Service area:</strong> Los Angeles & Orange County (incl. Bellflower, Long Beach, Anaheim, Fullerton, and surrounding areas).
+        </div>
+      </div>
+
+      <aside class="hero-right" aria-label="Quick facts">
+        <div class="feature">
+          <div class="icon" aria-hidden="true">🏠</div>
+          <div>
+            <h4>Residential & Commercial</h4>
+            <p class="small">Flexible scheduling for busy families and businesses.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="icon" aria-hidden="true">✨</div>
+          <div>
+            <h4>Deep Clean Expertise</h4>
+            <p class="small">Move-in/out, seasonal refreshes, or thorough deep cleans.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <div>
+            <h4>Trusted & Insured</h4>
+            <p class="small">Background-checked team who treat your home like their own.</p>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="wrap" aria-labelledby="about-heading">
+      <h3 id="about-heading">About HomeGlow</h3>
+      <p class="muted">At HomeGlow Cleaning, we believe a clean home brings peace. Natalie and her team combine attention to detail and gentle, effective products to create a calm, welcoming space for your family. We offer one-time, recurring, and custom cleaning plans tailored to your needs.</p>
+    </section>
+
+    <section id="services" class="services" aria-labelledby="services-heading">
+      <div class="wrap">
+        <h3 id="services-heading">Services</h3>
+        <div class="service-grid" role="list">
+          <article class="service-card" role="listitem" aria-labelledby="svc1">
+            <h3 id="svc1">Residential Cleaning</h3>
+            <p class="small">Weekly, bi-weekly, or monthly recurring cleanings to keep your home comfortable and tidy.</p>
+          </article>
+
+          <article class="service-card" role="listitem" aria-labelledby="svc2">
+            <h3 id="svc2">Deep Cleaning</h3>
+            <p class="small">Thorough cleaning for kitchens, bathrooms, baseboards, vents — perfect for seasonal refreshes.</p>
+          </article>
+
+          <article class="service-card" role="listitem" aria-labelledby="svc3">
+            <h3 id="svc3">Move-In / Move-Out</h3>
+            <p class="small">Make the transition smooth with a complete clean before you move in or after you move out.</p>
+          </article>
+
+          <article class="service-card" role="listitem" aria-labelledby="svc4">
+            <h3 id="svc4">Office & Commercial</h3>
+            <p class="small">Light commercial cleaning for small offices and daycare spaces — scheduled around your hours.</p>
+          </article>
+
+          <article class="service-card" role="listitem" aria-labelledby="svc5">
+            <h3 id="svc5">Customized Plans</h3>
+            <p class="small">Add-on services: fridge cleanout, oven cleaning, laundry, or pet-friendly options. We’ll build a plan that fits you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials wrap" aria-labelledby="test-heading" style="margin-top:12px">
+      <h3 id="test-heading">What clients say</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px">
+        <div class="testimonial">
+          <strong>“Natalie and her team did an amazing job! My home has never felt this peaceful.”</strong>
+          <div class="small muted" style="margin-top:8px">— Jessica M., Orange County</div>
+        </div>
+        <div class="testimonial">
+          <strong>“Punctual, kind, and so thorough. I love coming home now.”</strong>
+          <div class="small muted" style="margin-top:8px">— Marco R., Los Angeles</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-heading">
+      <div class="wrap" style="padding:0">
+        <h3 id="contact-heading">Ready for your home to glow?</h3>
+
+        <div class="contact-grid" style="margin-top:12px">
+          <!-- Contact form (opens email client) -->
+          <form id="contactForm" onsubmit="return sendEmail()" aria-label="Contact form">
+            <label for="name">Name</label>
+            <input id="name" name="name" required placeholder="Your full name" />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+
+            <label for="message">Message / Services & dates</label>
+            <textarea id="message" name="message" placeholder="Tell us what you need (address, preferred dates, number of rooms)"></textarea>
+
+            <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+              <button type="submit" class="btn-primary" style="border:none;cursor:pointer">Request Quote</button>
+              <a class="btn-ghost" href="tel:+17143986442">Call (714) 398-6442</a>
+            </div>
+          </form>
+
+          <div class="contact-info" aria-hidden="false">
+            <div style="background:var(--card);padding:14px;border-radius:12px;box-shadow:var(--shadow);">
+              <div style="font-weight:800">Contact</div>
+              <div style="margin-top:6px" class="small">Phone: <a href="tel:+17143986442"> (714) 398-6442</a></div>
+              <div class="small">Email: <a href="mailto:nataliencarroll@outlook.com">nataliencarroll@outlook.com</a></div>
+              <div style="margin-top:8px" class="small">Serving: Los Angeles & Orange County</div>
+            </div>
+
+            <div style="padding:14px;border-radius:12px;background:linear-gradient(180deg,#fff,#fff);box-shadow:var(--shadow);">
+              <div style="font-weight:800">Business Hours</div>
+              <div class="small" style="margin-top:6px">Mon–Sat: 8:00am – 6:00pm</div>
+              <div class="small">Sun: By request</div>
+            </div>
+
+            <div style="padding:12px;border-radius:12px;background:linear-gradient(180deg,#fff,#fff);box-shadow:var(--shadow);font-size:13px">
+              <strong>Quick tip:</strong>
+              <div class="small muted" style="margin-top:6px">Prefer a virtual quote? Send photos of the space in the message and we'll follow up with an estimate.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © <span id="year"></span> HomeGlow Cleaning — Serving Los Angeles & Orange County • <a href="mailto:nataliencarroll@outlook.com">nataliencarroll@outlook.com</a>
+  </footer>
+
+  <!-- LocalBusiness structured data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"HomeGlow Cleaning",
+    "telephone":"+1-714-398-6442",
+    "email":"nataliencarroll@outlook.com",
+    "areaServed":["Los Angeles County","Orange County"],
+    "description":"Warm and reliable residential and commercial cleaning serving Los Angeles & Orange County.",
+    "url": "",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bellflower",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+
+  <script>
+    // set copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      });
+    });
+
+    // contact form: opens user's email client with prefilled values
+    function sendEmail(){
+      const name = encodeURIComponent(document.getElementById('name').value.trim());
+      const email = encodeURIComponent(document.getElementById('email').value.trim());
+      const message = encodeURIComponent(document.getElementById('message').value.trim());
+      const subject = encodeURIComponent('HomeGlow Cleaning Request from ' + name);
+      const body = encodeURIComponent(
+        'Name: ' + name + '\n' +
+        'Email: ' + email + '\n\n' +
+        'Message:\n' + message + '\n\n' +
+        '---\nSent from HomeGlow website'
+      );
+      // Use mailto to open client
+      const mailto = 'mailto:nataliencarroll@outlook.com' + '?subject=' + subject + '&body=' + body;
+      window.location.href = mailto;
+      return false; // prevent normal submission
+    }
+  </script>
+
+</body>
+</html>
